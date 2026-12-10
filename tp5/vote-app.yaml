@@ -9,17 +9,14 @@ metadata:
 spec:
   project: default
   source:
-    # TODO : l'URL HTTPS de VOTRE fork.
-    repoURL: https://github.com/<VOTRE-COMPTE>/polytech-training
-    # TODO : la branche à suivre.
-    targetRevision: TODO
-    # TODO : le dossier qui contient les manifestes, relatif à la racine du dépôt.
-    path: TODO
+    # Mon fork, public : Argo CD le lit sans identifiants.
+    repoURL: https://github.com/Soren-Starck/polytech-training
+    targetRevision: main
+    path: k8s
   destination:
     # Le cluster sur lequel tourne Argo CD lui-même.
     server: https://kubernetes.default.svc
-    # TODO : le namespace de l'application (celui du TP4).
-    namespace: TODO
+    namespace: vote
   # Pas de syncPolicy pour l'instant : la synchronisation se fera à la main.
   # Partie « Laisser Argo CD synchroniser » : décommentez la ligne suivante.
   # syncPolicy: {automated: {prune: true, selfHeal: true}}

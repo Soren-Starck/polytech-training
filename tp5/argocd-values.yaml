@@ -5,13 +5,13 @@
 
 server:
   service:
-    # TODO : le type de Service qui donne une adresse IP publique (voir TP4).
-    type: ClusterIP
+    # Un Service LoadBalancer : le cloud provider d'AKS lui donne une IP publique (comme le vote au TP4).
+    type: LoadBalancer
 
 # Notre cluster n'a qu'un petit nœud : on coupe ce dont le TP n'a pas besoin.
 notifications:
-  # TODO : désactiver le contrôleur de notifications.
-  enabled: true
+  # Pas de notifications dans ce TP.
+  enabled: false
 applicationSet:
-  # TODO : ce composant n'a pas de clef "enabled" ; arrêtez-le en lui donnant 0 réplique.
-  replicas: 1
+  # Pas de clef "enabled" : 0 réplique arrête le contrôleur ApplicationSet.
+  replicas: 0
