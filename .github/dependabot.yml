@@ -1,0 +1,7 @@
+# Propose une pull request à chaque nouvelle version d'une action (hash et commentaire compris).
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
