@@ -43,3 +43,5 @@ spec:
               value: postgres://postgres:postgres@db:5432/postgres
             - name: FEATURE_CACHE_WARMUP
               value: "true"
+            - name: FEATURE_BATCH_INSERT
+              value: "true"
